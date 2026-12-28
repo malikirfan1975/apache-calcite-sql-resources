@@ -29,6 +29,6 @@ A curated index of official Apache Calcite SQL documentation, source, APIs, and 
 
 ## Maintenance
 
-This catalog is checked weekly against Apache Calcite's public documentation and source repositories. The scheduled updater should only change entries when it can verify a change, preserve official source links, and record the date of its last successful check here.
+A weekly GitHub Actions workflow checks the catalog's outbound links and reports confirmed dead links in its run. It does not discover new resources or rewrite catalog entries; update entries only when they can be verified against official sources.
 
-Last checked: 2026-12-28.
+Catalog initially curated: 2026-12-28.
